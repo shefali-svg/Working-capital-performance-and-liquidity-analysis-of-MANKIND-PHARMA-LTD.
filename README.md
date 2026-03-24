@@ -1,0 +1,1 @@
+Working Capital & Liquidity Analysis of Mankind Pharma Limited using financial statements and ratio analysis. Evaluates liquidity, efficiency, and cash conversion cycle to assess short-term financial health and operational performance.
